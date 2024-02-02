@@ -54,4 +54,4 @@ fn handler(selection: Match) -> HandleResult {
 }
 ```
 
-And that's it! That's all of the API needed to make runners. Refer to the plugins in the [plugins](plugins) folder for more examples.
+And that's it! That's all of the API needed to make runners. Refer to the plugins in the plugins folder for more examples.
