@@ -14,7 +14,7 @@ Here are the libraries you need to have to build & run it:
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/anyrun.svg)](https://repology.org/project/anyrun/versions)
 
-### Manual installation
+## Manual installation
 
 Make sure all of the dependencies are installed, and then run the following commands in order:
 
@@ -28,7 +28,7 @@ cp target/release/*.so ~/.config/anyrun/plugins # Copy all of the built plugins 
 cp examples/config.ron ~/.config/anyrun/config.ron # Copy the default config file
 ```
 
-### Nix
+## Nix
 
 You can use the flake:
 
